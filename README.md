@@ -97,7 +97,7 @@ gosdir FolderName
 
 ### Gosadd
 
-The current way to add a new custom template is
+The current way to add a new custom template is:
 
 ```
 gosadd -a "FolderName"
